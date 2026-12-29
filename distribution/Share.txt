@@ -1,0 +1,30 @@
+HEY NERD EDITS   /   0.5.2   /   WINDOWS x64
+
+Preview build. Checked locally on Windows. A second PC is still pending.
+
+On the creator's own computer, keep using HeyNerdEdits.lnk.
+The two Windows packages in this folder are for other Windows users.
+Send just one of them to a recipient. No project folder is needed.
+
+For a regular installation
+Send the file ending in Setup.exe. Open it, review the tool options and
+click Install. Launch Hey Nerd Edits from Start or the desktop.
+
+For a portable copy
+Send the original file ending in Portable.zip. Choose Extract All into
+a writable folder. Run SetupTools.exe and click Continue, then open
+Hey Nerd Edits.exe. Keep the extracted files together.
+
+The first setup offers any missing components. It needs internet for
+WebView2 or FFmpeg and FFprobe if they are missing. The video engine
+download is about 114 MB. Optional transcription, detailed vision,
+PDF and Face fit tools are a separate download. They use Python.
+For an existing PC with compatible tools, the editor works offline.
+
+Press Ctrl+K to find a tool, or Ctrl+comma to open Settings. You can
+change the background, sidebar, accent and app scale, set up tools or
+open the local workspace. Readme.txt inside the package has details.
+
+This Windows build is unsigned. Share only through a trusted channel.
+SHA256SUMS.txt lists both file hashes. Never send a working copy that
+contains a Workspace folder, personal footage, keys or saved projects.

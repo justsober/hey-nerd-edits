@@ -1,0 +1,36 @@
+.reference-line,.reference-palette,.save-style { display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
+.matching input,.feature-option input {accent-color:var(--color-accent)}
+.reference-line {justify-content:space-between}
+.reference-name { font-weight: 550; text-overflow: ellipsis; overflow: hidden; white-space: nowrap; }
+.reference-stats { display: grid; gap: var(--space-xs); font-size: 13px; }
+.reference-stats .reference-line { gap: var(--space-xs); color: var(--color-ink-2); }
+.reference-palette { display: flex; align-items: center; gap: 4px; flex-wrap: wrap; }
+.reference-palette span {
+  width: 19px; height: 19px; border: 1px solid var(--color-tick); border-radius: 4px;
+}
+.reference-palette span:first-child { margin-left: 4px; }
+.reference-ticks {
+  width: 100%; height: 26px; border-radius: 4px; background: var(--color-audio-bed);
+  stroke: var(--color-wave); stroke-width: 1.5px;
+}
+.style-features { padding: 0; border: 0; min-width: 0; margin: 3px 0 0; }
+.style-features legend { padding: 0 0 5px; color: var(--color-ink-2); }
+.feature-option {
+  display: grid; align-items: baseline; grid-template-columns: 16px 86px minmax(0,1fr);
+  gap: 9px; font-weight: 540; padding-block: 7px; border-top: 1px solid var(--color-rule); cursor: pointer;
+}
+.feature-option input { align-self: center; }
+.studio-home .feature-option small { margin-top: 0; color: var(--color-ink-2); }
+.feature-option i {
+  display: inline-block; vertical-align: -1px; margin-right: 5px;
+  width: 12px; height: 12px; border: 1px solid var(--color-tick); border-radius: 3px;
+}
+.feature-option:has(input:enabled):hover { background: var(--color-paper-3); }
+.studio-home .pacing-status { flex: 1 1 148px; min-width: 0; }
+.save-style { gap: var(--space-xs); }
+.save-style input {
+  flex: 1; min-width: 135px; background: var(--color-paper); border-radius: var(--radius-control);
+  border: 1px solid var(--color-rule); padding: 0 var(--space-sm); height: 36px;
+  user-select: text; color: var(--color-ink);
+}
+.save-style input::placeholder { color: var(--color-muted); }

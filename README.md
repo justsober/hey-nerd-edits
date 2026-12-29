@@ -4,6 +4,8 @@
 
 ### Cut it. Caption it. Understand why it works.
 
+<img src="docs/assets/banner.svg" alt="Hey Nerd Edits workflow: cut, caption, reverse-engineer references, erase details, make memes, and plan posts — locally on Windows" width="100%">
+
 **A local-first Windows video editor and creator workspace** for cutting footage,
 studying reference edits, making memes, and planning short videos —
 without uploading your footage to someone else's cloud.

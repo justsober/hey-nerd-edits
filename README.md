@@ -149,11 +149,48 @@ See [docs/development.md](docs/development.md) for setup and build steps.
 - [Build from source](docs/development.md)
 - [Third-party software and licenses](docs/third-party.md)
 
+## FAQ
+
+<details>
+<summary><b>Windows says "Windows protected your PC" — is it safe?</b></summary>
+
+That is SmartScreen warning about an unsigned preview build. Download only
+from this repository's Releases page, verify the file against
+`SHA256SUMS.txt`, then choose **More info → Run anyway** if the hash matches.
+
+</details>
+
+<details>
+<summary><b>Does my footage get uploaded anywhere?</b></summary>
+
+No. Editing and analysis run locally. AI provider features (Gemini,
+Antigravity, Ollama) only send what you confirm, and your API key is kept in
+memory for the session — never saved to disk. See [SECURITY.md](SECURITY.md).
+
+</details>
+
+<details>
+<summary><b>Installer or Portable — which one?</b></summary>
+
+Installer for everyday use on your own PC. Portable if you want it on a USB
+drive or can't install software. Both are the same app and version.
+
+</details>
+
+<details>
+<summary><b>Why does first setup download ~114 MB?</b></summary>
+
+That is FFmpeg/FFprobe, the local video engine, if your PC doesn't already
+have compatible tools. After setup, editing works offline.
+
+</details>
+
 ## Contributing
 
-Issues and pull requests are welcome. If you report a bug, include your
-Windows version, the app version (shown in Settings), and the steps that
-reproduce it — please don't attach personal footage or keys.
+Issues and pull requests are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md).
+Use the issue templates, include your Windows and app versions, and please
+don't attach personal footage or keys. Security problems go through
+[SECURITY.md](SECURITY.md), never a public issue.
 
 ## License
 

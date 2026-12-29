@@ -1,0 +1,35 @@
+name: Feature request
+description: Suggest an improvement for creators
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Hey Nerd Edits is local-first: features should work offline by default,
+        with online AI only after explicit user confirmation.
+  - type: textarea
+    id: workflow
+    attributes:
+      label: Your creator workflow
+      description: What are you making, and where does it get slow or painful today?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: The idea
+      description: What should the app do? A rough sketch is fine.
+    validations:
+      required: true
+  - type: dropdown
+    id: local
+    attributes:
+      label: Can this work fully locally?
+      options:
+        - Yes, fully local
+        - Needs optional downloaded tools
+        - Needs an online AI provider (user-confirmed)
+        - Not sure
+    validations:
+      required: true

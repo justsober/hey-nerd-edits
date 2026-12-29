@@ -1,0 +1,54 @@
+name: Bug report
+description: Something broke or behaved wrongly
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! Please do **not** attach personal footage, API keys, or saved projects.
+        For security problems, use the Security tab instead of an issue.
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: Shown in Settings (for example 0.5.2). Installer or Portable?
+      placeholder: "0.5.2, Setup.exe"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      placeholder: "Windows 11 24H2, x64"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Exact clicks/keys, starting from opening the app.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs actual
+      description: What you expected, and what happened instead.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Install / setup tools
+        - Video Cut / Auto Trim
+        - Magic Eraser / Speech
+        - Reverse Engineer
+        - Captions / Memes / Carousel
+        - Planning / Hook bank / Schedule
+        - AI provider (Gemini / Antigravity / Ollama)
+        - Other
+    validations:
+      required: true
